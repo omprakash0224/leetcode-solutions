@@ -313,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/omprakash0224/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/omprakash0224/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/omprakash0224/leetcode-solutions/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/omprakash0224/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/omprakash0224/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/omprakash0224/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0887-super-egg-drop](https://github.com/omprakash0224/leetcode-solutions/tree/master/0887-super-egg-drop) |
@@ -935,4 +936,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/omprakash0224/leetcode-solutions/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/omprakash0224/leetcode-solutions/tree/master/0595-big-countries) |
 | [0607-sales-person](https://github.com/omprakash0224/leetcode-solutions/tree/master/0607-sales-person) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/omprakash0224/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
